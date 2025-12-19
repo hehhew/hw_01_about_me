@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой личный сайт | Хозеенок Егор </title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Иконка сайта (фавикон) -->
+    <link rel="icon" href="https://img.icons8.com/color/96/000000/person-male.png" type="image/x-icon">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="site-header">
+        <h1>Привет! Я — Егор </h1>
+        <p class="tagline">Студент 3-го курса физико-технического факультета из Ярославля</p>
+        <a href="#about" class="btn-primary">Узнать больше</a>
+    </header>
+
+    <!-- Основная навигация -->
+    <nav class="main-nav">
+        <a href="index.html" class="nav-link active">Главная</a>
+        <a href="about.html" class="nav-link">Обо мне</a>
+        <a href="gallery.html" class="nav-link">Галерея</a>
+        <a href="contacts.html" class="nav-link">Контакты</a>
+    </nav>
+
+    <!-- Основное содержимое -->
+    <main class="container">
+        <!-- Секция "Обо мне" -->
+        <section id="about" class="section">
+            <h2>Обо мне</h2>
+            <div class="about-content">
+                <div class="text-content">
+                    <p>Я увлекаюсь видеоиграми, музыкой и фильмами. </p>
+                    <p>В свободное время я люблю гулять с друзьями. Это помогает мне отвлечься и найти новые идеи.</p>
+                    <!-- Блок с цитатой по образцу из примера -->
+                    <blockquote class="quote">
+                        <p>"Любовь — это единственное доступное нам чувство, способное выйти за пределы времени и пространства."</p>
+                    </blockquote>
+                </div>
+                <div class="image-content">
+                    <img src="https://i.ibb.co/XrDcyJwp/photo-2025-12-19-21-27-09.jpg" alt="Моё фото" class="profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция "Что вы найдёте здесь?" -->
+        <section class="section section-highlight">
+            <h2>Что вы найдёте здесь?</h2>
+            <p>Это мой личный уголок в сети. Здесь я делюсь своими мыслями, работами и увлечениями. На сайте вы можете:</p>
+            <ul class="features-list">
+                <li>📖 <strong>Узнать больше</strong> о моём пути, целях и взглядах на жизни в разделе "Обо мне".</li>
+                <li>🖼️ <strong>Посмотреть фотографии</strong> из моей жизни, путешествий и проектов в "Галерее".</li>
+                <li>📧 <strong>Связаться со мной</strong> для предложений, вопросов или просто приятной беседы на странице "Контакты".</li>
+                <li>💼 <strong>Следить за моими</strong> учебными и pet-проектами по веб-разработке.</li>
+            </ul>
+            <p>Надеюсь, вам будет интересно! Буду рад общению.</p>
+        </section>
+
+        <!-- Секция с призывом к действию и ссылками -->
+        <section class="section cta-links">
+            <h2>Давайте общаться!</h2>
+            <p>Вы можете найти меня в социальных сетях или написать напрямую.</p>
+            <div class="social-links">
+                <a href=https://vk.com/hehhew target="_blank" class="social-btn vk">VKontakte</a>
+                <a href=https://t.me/heh_hew target="_blank" class="social-btn tg">Telegram</a>
+                <a href=https://github.com/hehhew target="_blank" class="social-btn gh">GitHub</a>
+                <a href=mailto:e.xozeenok@gmail.com class="social-btn email">Email</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer class="site-footer">
+        <p>© <span id="currentYear">2025</span> Егор. Все права защищены.</p>
+        <p class="footer-note">Сайт создан в рамках учебного курса по веб-разработке.</p>
+    </footer>
+
+    <!-- Небольшой скрипт для подстановки текущего года в подвале -->
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
